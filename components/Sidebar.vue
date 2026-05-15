@@ -1,26 +1,22 @@
 <script setup>
 let isOpen = ref(false)
-
-function toggleMenu() {
-  isOpen = !isOpen
-}
 </script>
 
 <template>
   <aside class="sidebar" :class="{ active: isOpen }">
     <div class="sidebar-info">
       <figure class="avatar-box">
-        <img src="/images/my-avatar.png" alt="Azad Furkan ŞAKAR" width="80">
+        <img src="/images/my-avatar.png" alt="John Paul Wile" width="80">
       </figure>
 
       <div class="info-content">
-        <h1 class="name" title="Azad Furkan ŞAKAR">
-          Azad Furkan ŞAKAR
+        <h1 class="name" title="John Paul Wile">
+          John Paul Wile
         </h1>
 
         <p class="title text-center xl:block flex items-center justify-center gap-1">
-          <span class="xl:after:content-[''] after:content-[',']">Civil Engineer</span>
-          <span>Web developer</span>
+          <span class="xl:after:content-[''] after:content-[',']">Tech Lead</span>
+          <span>Full Stack Developer</span>
         </p>
       </div>
 
@@ -45,7 +41,7 @@ function toggleMenu() {
               Email
             </p>
 
-            <a href="mailto:info@afsakar.com" class="contact-link">info@afsakar.com</a>
+            <a href="mailto:botsone@gmail.com" class="contact-link">botsone@gmail.com</a>
           </div>
         </li>
 
@@ -59,7 +55,7 @@ function toggleMenu() {
               Github
             </p>
 
-            <a href="https://github.com/afsakar" class="contact-link" target="_blank">afsakar</a>
+            <a href="https://github.com/bots" class="contact-link" target="_blank">bots</a>
           </div>
         </li>
 
@@ -73,7 +69,7 @@ function toggleMenu() {
               Linkedin
             </p>
 
-            <a href="https://tr.linkedin.com/in/afsakar" class="contact-link" target="_blank">Azad Furkan ŞAKAR</a>
+            <a href="https://www.linkedin.com/in/johnpaulwile" class="contact-link" target="_blank">John Paul Wile</a>
           </div>
         </li>
 
@@ -87,7 +83,7 @@ function toggleMenu() {
               Location
             </p>
 
-            <address>Diyarbakır, Turkey</address>
+            <address>Colorado Springs, CO</address>
           </div>
         </li>
       </ul>
@@ -96,13 +92,13 @@ function toggleMenu() {
 
       <ul class="social-list">
         <li class="social-item">
-          <NuxtLink to="https://www.twitter.com/afsakar" class="social-link" target="_blank">
+          <NuxtLink to="https://twitter.com/JohnPaulWile" class="social-link" target="_blank">
             <ion-icon name="logo-twitter" />
           </NuxtLink>
         </li>
 
         <li class="social-item">
-          <NuxtLink to="https://www.instagram.com/afsakar" class="social-link" target="_blank">
+          <NuxtLink to="https://www.instagram.com/botsone" class="social-link" target="_blank">
             <ion-icon name="logo-instagram" />
           </NuxtLink>
         </li>

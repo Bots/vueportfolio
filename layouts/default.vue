@@ -7,8 +7,14 @@ useHead({
     lang: locale,
   },
   titleTemplate: (pageTitle) => {
-    return pageTitle ? `${pageTitle} - Azad Furkan ŞAKAR` : 'Azad Furkan ŞAKAR'
+    return pageTitle ? `${pageTitle} - John Paul Wile` : 'John Paul Wile'
   },
+  meta: [
+    {
+      name: 'description',
+      content: 'John Paul Wile - Tech Lead & Full Stack Developer. Building AI agents, voice bots, and modern web applications.',
+    },
+  ],
   link: [
     {
       rel: 'icon', type: 'image/png', href: '/nuxt.png',

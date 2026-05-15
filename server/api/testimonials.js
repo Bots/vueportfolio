@@ -4,37 +4,37 @@ export default defineEventHandler(() => {
   return [
     {
       id: 1,
-      title: 'Daniel lewis',
+      title: 'Team Lead',
       content: {
-        en: 'Richard was hired to create a corporate identity. We were very pleased with the work done. She has a lot of experience and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt consectetur adipiscing elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.',
-        tr: 'Richard kurumsal bir kimlik yaratmak için işe alındı. Yapılan işten çok memnun kaldık. Çok fazla tecrübesi var ve müşterinin ihtiyaçları konusunda çok endişeli. Lorem ipsum dolor sit amet, ullamcous cididt consectetur adipiscing elit, seds do et eiusmod tempor incididunt ut workels dolore magnarels alia.',
+        en: 'John consistently delivers high-quality work and brings innovative solutions to complex problems. His expertise in both frontend and backend development makes him an invaluable asset to any team.',
+        tr: 'John tutarlı şekilde yüksek kaliteli işler sunar ve karmaşık sorunlara yenilikçi çözümler getirir.',
       },
       image: '/images/avatar-1.png',
     },
     {
       id: 2,
-      title: 'Jessica miller',
+      title: 'Colleague',
       content: {
-        en: 'Jessica miller was hired to create a corporate identity. We were very pleased with the work done. She has a lot of experience and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt consectetur adipiscing elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.',
-        tr: 'Jessica miller kurumsal bir kimlik yaratmak için işe alındı. Yapılan işten çok memnun kaldık. Çok fazla tecrübesi var ve müşterinin ihtiyaçları konusunda çok endişeli. Lorem ipsum dolor sit amet, ullamcous cididt consectetur adipiscing elit, seds do et eiusmod tempor incididunt ut workels dolore magnarels alia.',
+        en: 'Working with John on AI projects has been fantastic. His ability to bridge the gap between cutting-edge AI research and practical, production-ready applications is remarkable.',
+        tr: 'John ile AI projelerinde çalışmak harika bir deneyimdi.',
       },
       image: '/images/avatar-2.png',
     },
     {
       id: 3,
-      title: 'Emily evans',
+      title: 'Client',
       content: {
-        en: 'Emily evans was hired to create a corporate identity. We were very pleased with the work done. She has a lot of experience and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt consectetur adipiscing elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.',
-        tr: 'Emily evans kurumsal bir kimlik yaratmak için işe alındı. Yapılan işten çok memnun kaldık. Çok fazla tecrübesi var ve müşterinin ihtiyaçları konusunda çok endişeli. Lorem ipsum dolor sit amet, ullamcous cididt consectetur adipiscing elit, seds do et eiusmod tempor incididunt ut workels dolore magnarels alia.',
+        en: 'John delivered our project ahead of schedule with exceptional quality. His attention to detail and understanding of our requirements made the entire process smooth and enjoyable.',
+        tr: 'John projemizi beklentilerin üzerinde kaliteyle teslim etti.',
       },
       image: '/images/avatar-3.png',
     },
     {
       id: 4,
-      title: 'Henry william',
+      title: 'Open Source Contributor',
       content: {
-        en: 'Henry william was hired to create a corporate identity. We were very pleased with the work done. She has a lot of experience and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt consectetur adipiscing elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.',
-        tr: 'Henry william kurumsal bir kimlik yaratmak için işe alındı. Yapılan işten çok memnun kaldık. Çok fazla tecrübesi var ve müşterinin ihtiyaçları konusunda çok endişeli. Lorem ipsum dolor sit amet, ullamcous cididt consectetur adipiscing elit, seds do et eiusmod tempor incididunt ut workels dolore magnarels alia.',
+        en: 'John\'s contributions to open source, especially in the AI agent and voice bot space, have been incredibly valuable to the community. His BotStack project is a great example of practical AI tooling.',
+        tr: 'John\'ın açık kaynak katkılarını, özellikle AI ajan ve ses bot alanında, topluluk için inanılmaz değerli.',
       },
       image: '/images/avatar-4.png',
     },

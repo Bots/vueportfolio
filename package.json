@@ -6,8 +6,7 @@
     "dev": "nuxi dev",
     "start": "node .output/server/index.mjs",
     "lint": "eslint .",
-    "postinstall": "nuxi prepare",
-    "generate": "nuxi generate"
+    "generate": "nuxt generate"
   },
   "devDependencies": {
     "@antfu/eslint-config": "^0.26.3",

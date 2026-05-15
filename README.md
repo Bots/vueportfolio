@@ -1,47 +1,48 @@
-<h2 align="center">
+# John Paul Wile - Personal Portfolio
 
-vCard Portfolio Nuxt 3 Template<br>
-<small>(extends from [codewithsadee](https://github.com/codewithsadee/vcard-personal-portfolio))</small>
-
-</h2><br>
-
-<pre align="center">
-🧪 Working in Progress
-</pre>
-
-![vCard Desktop Demo](https://github.com/codewithsadee/vcard-personal-portfolio/raw/master/website-demo-image/desktop.png)
-![vCard Mobile Demo](https://github.com/codewithsadee/vcard-personal-portfolio/raw/master/website-demo-image/mobile.png)
+A personal portfolio website built with Nuxt 3, Vue 3, and Tailwind CSS.
 
 ## Features
 
-- [💚 Nuxt 3](https://v3.nuxtjs.org) - SSR, ESR, File-based routing, components auto importing, modules, etc.
+- [Nuxt 3](https://v3.nuxtjs.org) - SSR, ESR, File-based routing, components auto importing, modules
+- Vite - Instant HMR
+- [Tailwind CSS](https://tailwindcss.com) - Utility-first CSS framework
+- [PrimeVue](https://www.primefaces.org/primevue/) - Rich set of open source UI components
+- TypeScript
+- Pinia for state management
+- Vue i18n for internationalization (EN/TR)
+- Dark/Light mode with auto detection
+- Responsive design
 
-- ⚡️ Vite - Instant HMR
+## Tech Stack
 
-- 🎨 [Tailwind CSS](https://github.com/tailwindcss) - A utility-first CSS framework packed.
+- JavaScript / TypeScript
+- Vue 3 / Nuxt 3
+- Tailwind CSS
+- PrimeVue
+- Pinia
+- Vue i18n
 
-- :eight_spoked_asterisk: [PrimeVue](https://www.primefaces.org/primevue/) - PrimeVue is a rich set of open source native components for Vue.
+## Getting Started
 
-- 🔥 The `<script setup>` syntax
+```bash
+# Install dependencies
+pnpm install
 
-- 🍍 [State Management via Pinia](https://pinia.esm.dev), see [./composables/user.ts](./composables/user.ts)
+# Start development server
+pnpm dev
 
-- 📑 [Layout system](./layouts)
+# Build for production
+pnpm build
 
-- 📥 APIs auto importing - for Composition API, VueUse and custom composables.
+# Generate static site
+pnpm generate
+```
 
-- 🏎 Zero-config cloud functions and deploy
+## Deployment
 
-- 🦾 TypeScript, of course
+Deploy to Netlify, Vercel, or any hosting that supports Node.js.
 
-## Plugins
+## License
 
-### Nuxt Modules
-
-- [VueUse](https://github.com/vueuse/vueuse) - collection of useful composition APIs.
-- [ColorMode](https://github.com/nuxt-community/color-mode-module) - dark and Light mode with auto detection made easy with Nuxt.
-- [Pinia](https://pinia.esm.dev/) - intuitive, type safe, light and flexible Store for Vue.
-
-### Clone to local
-
-If you prefer to do it manually with the cleaner git history
+MIT

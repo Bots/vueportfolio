@@ -2,6 +2,7 @@
 import { useI18n } from 'vue-i18n'
 
 useHead({
+  title: 'About',
 })
 
 onMounted(() => {
@@ -44,17 +45,12 @@ const { data: services } = await useFetch('/api/services')
 
     <section class="about-text">
       <p>
-        I'm Creative Director and UI/UX Designer from Sydney, Australia, working in web development and print media.
-        I enjoy
-        turning complex problems into simple, beautiful and intuitive designs.
+        I'm a Tech Lead and Full Stack Developer based in Colorado Springs, CO, specializing in AI agents, voice interfaces, and modern web applications.
+        I enjoy building systems that bridge the gap between human interaction and intelligent automation.
       </p>
 
       <p>
-        My job is to build your website so that it is functional and user-friendly but at the same time attractive.
-        Moreover, I
-        add personal touch to your product and make sure that is eye-catching and easy to use. My aim is to bring
-        across your
-        message and identity in the most creative way. I created web design for many famous brand companies.
+        My work spans from developing autonomous coding agents and voice-activated chatbots to building production web applications. I lead development at Forward Flow, where I architect and ship full-stack solutions. I'm passionate about practical AI applications, from local LLM tooling to real-time voice interfaces, and I love turning complex technical challenges into elegant, usable products.
       </p>
     </section>
 
@@ -62,7 +58,7 @@ const { data: services } = await useFetch('/api/services')
 
     <section class="service">
       <h3 class="h3 service-title">
-        What i'm doing?
+        What I'm doing?
       </h3>
 
       <ul class="service-list">
@@ -81,7 +77,7 @@ const { data: services } = await useFetch('/api/services')
         <li v-for="testimonial in testimonials" :key="testimonial.id" class="testimonials-item" @click="showTestimonial(testimonial.id)">
           <div class="content-card">
             <figure class="testimonials-avatar-box">
-              <img :src="testimonial.image" alt="Daniel lewis" width="60">
+              <img :src="testimonial.image" alt="testimonial" width="60">
             </figure>
 
             <h4 class="h4 testimonials-item-title">
@@ -108,7 +104,7 @@ const { data: services } = await useFetch('/api/services')
 
         <div class="flex gap-5 mb-5 justify-start items-center">
           <div class="modal-avatar-box">
-            <img :src="testimonialItem.image" alt="Daniel lewis" width="80">
+            <img :src="testimonialItem.image" alt="testimonial" width="80">
           </div>
 
           <div class="modal-content">
@@ -124,7 +120,7 @@ const { data: services } = await useFetch('/api/services')
           <p class="text-justify text-gray-400 text-sm md:text-md" v-html="locale === 'en' ? testimonialItem.content?.en : testimonialItem.content?.tr" />
         </div>
         <div class="mt-2 flex justify-end text-sm text-gray-600 italic">
-          Company Co.
+          Forward Flow
         </div>
       </section>
     </div>
